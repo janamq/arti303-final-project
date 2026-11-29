@@ -1,0 +1,13 @@
+data_path: "data/raw/dataset.csv"
+text_column: "text"
+target_column: "airline_sentiment"
+personal_columns:
+  - name
+  - tweet_coord
+  - tweet_location
+  - user_timezone
+test_size: 0.2
+random_seed: 42
+
+
+

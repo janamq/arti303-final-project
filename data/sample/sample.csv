@@ -1,0 +1,101 @@
+tweet_id,airline_sentiment,airline_sentiment_confidence,negativereason,negativereason_confidence,airline,airline_sentiment_gold,negativereason_gold,retweet_count,text,tweet_created
+568104985935753216,negative,0.634,Customer Service Issue,0.634,US Airways,,,0,must be nice to take your customer service phone off the hook fendforyourself,2015-02-18 09:49:18 -0800
+569454891644674049,negative,1.0,Cancelled Flight,0.6777,US Airways,,,0,i was meant to fly on sat you just made it tues i can't afford to stay in a hotel for another two nights,2015-02-22 03:13:20 -0800
+569813752268374016,neutral,0.6596,,0.0,United,,,0,basically i need to leave from hawaii late flight evening midnight and get back to philly late flight monday night most trips get me in tues,2015-02-23 02:59:19 -0800
+569861557775163393,neutral,0.6883,,,Delta,,,0,how can i best track deals and special flight offers i'm liking your international options,2015-02-23 06:09:17 -0800
+570135205123530752,negative,1.0,Late Flight,0.7219,American,,,0,worst service ever delayed flights for more than 5 hours plus you missed my bag and your employees are rude,2015-02-24 00:16:40 -0800
+570084337099673600,negative,1.0,Flight Booking Problems,0.6601,US Airways,,,0,instead the miles are credited to an account that i did not open my request to merge the accounts is denied,2015-02-23 20:54:32 -0800
+569608734332162048,negative,1.0,Late Flight,1.0,United,,,0,pls stop sending texts every 15mins saying my flight is delayed another 15mins it's been 3hrs i usually defend u but this is lame,2015-02-22 13:24:39 -0800
+570227911803998208,negative,1.0,Customer Service Issue,1.0,American,,,0,there is no local agent there is no person to answer our questions and their phone service is terrible,2015-02-24 06:25:03 -0800
+569478023839416320,negative,1.0,Customer Service Issue,0.6657,US Airways,,,0,now on hold for 2 hrs 20 min this is ridiculous,2015-02-22 04:45:15 -0800
+568783658150191104,negative,0.6774,Can't Tell,0.3441,US Airways,,,0,are you fucking kidding me,2015-02-20 06:46:06 -0800
+569534939642925058,neutral,1.0,,,Southwest,,,0,will the daytona 500 be available on free tv,2015-02-22 08:31:25 -0800
+569634891857600514,neutral,1.0,,,Delta,,,0,the man with the smell left nd now there's this stupid girl asking me questions can yall help,2015-02-22 15:08:36 -0800
+570022265343123456,positive,1.0,,,American,,,0,everything for sorted out thanks for the help excited to get home tonight,2015-02-23 16:47:53 -0800
+567783687980367872,negative,1.0,Customer Service Issue,0.6834,Virgin America,,,0,as one of the travelers affected by the boston storm i'm shocked at virgin's complete apathy toward their customers,2015-02-17 12:32:34 -0800
+569108027644645376,negative,0.6246,Bad Flight,0.6246,US Airways,,,0,flight 705 fra cat did some odd zig zagging movements over frankfurt is everything ok,2015-02-21 04:15:01 -0800
+568153752533733376,negative,1.0,Customer Service Issue,1.0,US Airways,,,0,how does that help me when i get no response from there usairwayssucks,2015-02-18 13:03:05 -0800
+568154805362950146,negative,1.0,Customer Service Issue,1.0,United,,,0,can someone assist me with my dm's waiting 1 hour on phone 2 hours on twitter,2015-02-18 13:07:16 -0800
+568198843034169344,neutral,0.6651,,0.0,Southwest,,,0,yay and are dependents with id wife children eligible to use this discount too how do you use it over the phone inperson,2015-02-18 16:02:15 -0800
+568061283200839681,negative,1.0,Can't Tell,0.6542,US Airways,,,0,still can't get through and travel in 2 days ridiculous donthavehighhopes,2015-02-18 06:55:38 -0800
+569874524922978304,neutral,1.0,,,Southwest,,,0,is there a link to a site that displays any delays or cancelled flightations of flights to and from,2015-02-23 07:00:49 -0800
+568845241526038528,negative,0.6285,Cancelled Flight,0.6285,Southwest,,,0,huge problem with someone whose ticket was cancelled flighted mid trip can you dm,2015-02-20 10:50:48 -0800
+569671908251213824,neutral,0.6314,,,Southwest,,,0,companion pass please,2015-02-22 17:35:41 -0800
+569657264262533120,negative,1.0,Customer Service Issue,1.0,American,,,0,i am honestly in shock how this process and service compares to my other airline experiences not really sure what to say,2015-02-22 16:37:30 -0800
+567908046619439104,negative,1.0,Cancelled Flight,0.3511,US Airways,,,0,already called no other options flight is being reimbursed never again you are unreliable for business travelers,2015-02-17 20:46:44 -0800
+569255973958889472,negative,1.0,Customer Service Issue,1.0,Delta,,,0,we tried they're not at all helpful terrible customer service at this airport at least,2015-02-21 14:02:55 -0800
+569627490672517120,negative,1.0,Cancelled Flight,0.6337,United,,,0,have you read your own same day travel change policy,2015-02-22 14:39:11 -0800
+569191124373520384,negative,1.0,Can't Tell,1.0,Delta,,,0,the first place but i really didn't need the extra stress at this already terrible time oh by the way i made the flight with 30,2015-02-21 09:45:13 -0800
+568223557806915585,negative,0.6538,Late Flight,0.3336,United,,,0,please stall flight 1535 out of ord i have to get to sna tonight,2015-02-18 17:40:27 -0800
+568522747501895680,neutral,1.0,,,United,,,0,what delivery service do you use i'd like to call them myself,2015-02-19 13:29:20 -0800
+568077686507229184,neutral,0.6765,,0.0,US Airways,,,0,just realized my advantage number wasn't used for my flight how do i get my ff miles,2015-02-18 08:00:49 -0800
+569691767953436674,negative,1.0,Customer Service Issue,1.0,Southwest,,,0,i need to cancelled flight one leg of a flight but can't seem to do this online been on hold on the phone for 10 minutes any help,2015-02-22 18:54:36 -0800
+569143946930196483,negative,1.0,Cancelled Flight,1.0,Southwest,,,0,thanks for the cancelled flightation today only airline that's cancelled flighted lost a customer today,2015-02-21 06:37:45 -0800
+569956192111316992,negative,1.0,Late Flight,1.0,United,,,0,20 min more delays to flt 2086 at sfo 2 load 2 more pax makes no sense will strand many of us overnight at ord due to missed cnxns,2015-02-23 12:25:20 -0800
+570305098557091840,neutral,0.6472,,0.0,Delta,,,0,update on flight 462 would be appreciated when you have time thanks,2015-02-24 11:31:45 -0800
+569211244693098496,negative,0.6197,Late Flight,0.6197,United,,,0,we are delayed in san pedro belize we are scheduled to fly out at 3pm from belize city to houston will you wait please,2015-02-21 11:05:10 -0800
+569998668775862272,negative,1.0,Flight Booking Problems,0.3764,American,,,0,i had it until last night but because severe weather i could make the needed changes and now fair goes up 150 each,2015-02-23 15:14:07 -0800
+568897013997289472,neutral,1.0,,,Delta,,,0,when will you release november flights for flight booking problems,2015-02-20 14:16:32 -0800
+569003837975089152,negative,1.0,Customer Service Issue,1.0,Delta,,,0,you're customer service is terrible neveragain flywhonotblue,2015-02-20 21:21:01 -0800
+569627839374467072,negative,1.0,Customer Service Issue,1.0,American,,,1,do you guys teach poor customer service or is it just part of an american dream,2015-02-22 14:40:34 -0800
+569879497891303424,neutral,1.0,,,Delta,,,0,what's the easiest way to get a ticket receipt can i get one at check in or can i get one online thanks,2015-02-23 07:20:34 -0800
+567893704058474496,neutral,0.6611,,0.0,United,,,0,returned from vacation went to luggage services golf bag was presented in clear wrap that could've been used in the first place,2015-02-17 19:49:44 -0800
+569117839308800001,negative,1.0,Customer Service Issue,0.6549,US Airways,,,0,incapable of seating a 2yo and mom together toddler in his own row fail,2015-02-21 04:54:01 -0800
+568027668026937344,negative,0.6919,Can't Tell,0.6919,Delta,,,0,wonder if that's the pilot tweeting you back is it legal to tweet and fly what if the plane in front stops suddenly,2015-02-18 04:42:04 -0800
+568836477099995137,neutral,0.6759,,,Southwest,,,0,so the fares i see for flights in fall are the absoulutely lowest they will be,2015-02-20 10:15:59 -0800
+568760648135544832,negative,1.0,Late Flight,1.0,US Airways,,,0,is the worst still haven't left everyone missing connections,2015-02-20 05:14:40 -0800
+568350913858965504,positive,1.0,,,United,,,0,all goods i'll call tomorrow thanks,2015-02-19 02:06:31 -0800
+569789622491820032,negative,1.0,Can't Tell,0.3641,American,,,0,got it worked out had to postpone my trip and pay extra though not easy for a poor graduate student,2015-02-23 01:23:26 -0800
+569734821091487744,negative,1.0,Customer Service Issue,1.0,US Airways,,,0,ok my 4th try today giving up at 12 45am after 138 minute hold time terrible,2015-02-22 21:45:41 -0800
+569633357451153408,negative,1.0,Flight Booking Problems,0.6759999999999999,US Airways,,,0,i don't understand why i can't get my missing miles i was on the flight it was in my dividend miles account help,2015-02-22 15:02:30 -0800
+569307917712805889,positive,0.3519,,0.0,Delta,,,0,if you follow me i will be able to dm you thanks,2015-02-21 17:29:19 -0800
+568068509613178880,negative,1.0,Bad Flight,1.0,United,,,0,thanks for reaching out the seat was hard not enough cushion ok for short flight btw ua6465 flight and crew were great,2015-02-18 07:24:21 -0800
+569938939122991104,negative,1.0,Late Flight,0.6492,US Airways,,,0,4 segments 4 4 delayed gnv gt ctl ctl gt jan jan gt ctl ctl gt gnv my year off from flying with you guys was the way to go,2015-02-23 11:16:46 -0800
+569651320736522240,negative,1.0,Customer Service Issue,1.0,American,,,0,we did for the last 8 hours your customer service is horrendous i should have flown delta,2015-02-22 16:13:53 -0800
+569895210777501696,negative,1.0,Cancelled Flight,0.6703,American,,,0,has the worst flights and customer service this is the second time i've been cancelled flighted gotta pay for hotel and find rides now,2015-02-23 08:23:01 -0800
+568485564112117760,negative,1.0,Customer Service Issue,0.6508,Delta,,,0,has screwed me over for the last time glad to give you my business jetscrew awfulcustomerservice,2015-02-19 11:01:35 -0800
+570298744723415040,positive,0.6639,,,American,,,0,got another flight thanks you,2015-02-24 11:06:31 -0800
+569738877969129472,negative,1.0,Late Flight,0.7,American,,,0,stuck in airplane both on way out of phl and again in houston all passengers frustrated makes me want to avoid airline,2015-02-22 22:01:48 -0800
+569641607584206850,negative,1.0,Can't Tell,0.6533,United,,,0,i think not i'm not flying you again if i can help it,2015-02-22 15:35:17 -0800
+569925590276419584,neutral,1.0,,,Delta,,,0,woof,2015-02-23 10:23:44 -0800
+569620438734807042,negative,0.6575,Customer Service Issue,0.3375,Southwest,,,0,just sent it,2015-02-22 14:11:10 -0800
+567807844687577089,neutral,1.0,,,Delta,,,0,if you have well priced flights to oahu we could be best friends,2015-02-17 14:08:34 -0800
+568776728333541376,neutral,0.3469,,0.0,Southwest,,,0,can you please follow so i can dm thx,2015-02-20 06:18:34 -0800
+568078149231067136,positive,1.0,,,Delta,,,0,anything for you flyfi,2015-02-18 08:02:39 -0800
+568166478572204032,negative,1.0,Bad Flight,0.6836,US Airways,,,0,to clt from jfk nasty planes dirty seats amp floors rude flight attendants hopefully aa can get you cleaned up disgusting vile,2015-02-18 13:53:39 -0800
+568127152450871296,negative,1.0,Flight Booking Problems,0.6571,United,,,0,how can i trust united with future flight booking problemss when a confirmed ticketed and purchased ticket is cancelled flightled after the fact,2015-02-18 11:17:23 -0800
+569973034880098304,negative,1.0,Customer Service Issue,1.0,American,,,0,the best is your 800 message saying to use website and your website is saying you need to call if you don't answer hardtodo,2015-02-23 13:32:15 -0800
+569708173831094272,negative,1.0,Customer Service Issue,1.0,Southwest,,,0,what robot is running this account the same one that doesn't remember anything they ask same conversation over and over,2015-02-22 19:59:47 -0800
+568803996774879232,positive,0.6884,,,Virgin America,,,0,i mean probably inappropriate while on board but it's on,2015-02-20 08:06:55 -0800
+568784436428300290,positive,0.6955,,,Southwest,,,0,jackpot legroom,2015-02-20 06:49:11 -0800
+567787240399851520,negative,0.6667,Customer Service Issue,0.3542,United,,,0,what link those are all the email offers u sent me in a year to buy transfer miles the last 1 just expired,2015-02-17 12:46:41 -0800
+568213843618299904,negative,1.0,Can't Tell,0.6804,US Airways,,,0,not a great experience for my first time flying us airways going forward i'll probably be taking my business elsewhere,2015-02-18 17:01:51 -0800
+569025196230877184,positive,0.6531,,,United,,,0,i hope so too,2015-02-20 22:45:53 -0800
+569999614624927744,positive,0.6741,,0.0,United,,,0,that's exactly the point it fits i'm premier access boarding group 2 this was a return ticket i've been doing this for 15 yrs,2015-02-23 15:17:52 -0800
+568198057155641344,negative,1.0,Flight Booking Problems,0.3868,Delta,,,0,i'd fly to an airline who actually gave a crap about its fliers outside of generic apologies jet blue is terrible jetblue,2015-02-18 15:59:08 -0800
+567992830943223808,neutral,1.0,,,Delta,,,0,drops a new video off the upcoming project thetakeover produced by yponthebeat rt,2015-02-18 02:23:38 -0800
+569676450552537088,neutral,1.0,,,American,,,0,why is it most first class passengers now request the sand which from coach,2015-02-22 17:53:44 -0800
+569989252613689344,negative,1.0,Customer Service Issue,1.0,American,,,0,been calling all morning still can't get through i need to chge a flight that is this week,2015-02-23 14:36:42 -0800
+568105481018822656,neutral,1.0,,,Southwest,,,0,i will not have my passport in time for my trip could i still fly with photo id thingsishouldknow ifeeldumb,2015-02-18 09:51:16 -0800
+567805176388788224,negative,1.0,Customer Service Issue,1.0,United,,,0,you're just using automated responses and don't have the decency to actually care respond,2015-02-17 13:57:58 -0800
+569667082499035137,negative,1.0,Customer Service Issue,1.0,United,,,0,customer service sucks they hang up after waiting an hour and talking for 5 minutes,2015-02-22 17:16:31 -0800
+567803477762797570,negative,1.0,Late Flight,1.0,US Airways,,,0,feeling helpless at tanpa airport how can i talk to someone flight delayed 4 times need help missed connections will be prob,2015-02-17 13:51:13 -0800
+569172396680175616,negative,1.0,Bad Flight,0.6727,United,,,0,on sfo gt aus ua343 2 17 is9jx1 my seat appears to have had a mite problem dr recently confirmed over 50 bug bites were mites,2015-02-21 08:30:48 -0800
+569857415027564545,neutral,0.6599,,,American,,,0,do you know if there is wifi on this flight if so how much is it thank you,2015-02-23 05:52:49 -0800
+569703417628770304,negative,1.0,Lost Luggage,1.0,American,,,0,what are the odds my bag was picked up by someone not me while in another country because it says it hasn't been located yet,2015-02-22 19:40:53 -0800
+569452063920226304,neutral,1.0,,,Virgin America,,,0,beats eps views takes on southwestair va luv investor's business daily,2015-02-22 03:02:06 -0800
+568763876377907200,negative,1.0,Can't Tell,0.6699,Southwest,,,0,is this account even aware of the destinationdragons contest the one youre fucking up for me,2015-02-20 05:27:29 -0800
+569595245945597952,negative,1.0,Customer Service Issue,0.6715,United,,,1,trying to check in for tomorrow's flight website keeps timing out what's up,2015-02-22 12:31:03 -0800
+568111010856480768,negative,1.0,Can't Tell,0.6667,US Airways,,,1,yeah either by refunding my money or 2 free round trips to compensate for all the trouble we were put through,2015-02-18 10:13:14 -0800
+569431884217909248,negative,1.0,Customer Service Issue,0.3495,US Airways,,,0,just cancelled flighted my flight and told me to call to rebook been on hold for 48 minutes at 4 am and still waiting,2015-02-22 01:41:55 -0800
+567883485542658048,negative,1.0,Customer Service Issue,0.6559999999999999,United,,,0,my wife has been on the phone several times for past 3 days with no result,2015-02-17 19:09:08 -0800
+570136706877272064,negative,1.0,Customer Service Issue,0.6872,American,,,0,i have filed multiple complaints i prefer to continue warning the public instead of wasting more time with this inhumane corp,2015-02-24 00:22:38 -0800
+570287303681294337,neutral,0.6522,,,Delta,,,0,i'm not sure if you can do anything to help me with that but if you can that'd be great,2015-02-24 10:21:03 -0800
+569639587842281473,negative,1.0,Late Flight,1.0,Southwest,,,0,two delayed flights in a row neither one of them explained,2015-02-22 15:27:15 -0800
+568091623986319360,negative,0.6558,Late Flight,0.6558,Southwest,,,0,it's ok i forgive you guys,2015-02-18 08:56:12 -0800
+570179562174328832,negative,1.0,Customer Service Issue,0.6761,American,,,0,lax ogg lax using hard earned miles and was given lousy service faulty seats on both legs and damaged bag your customer care,2015-02-24 03:12:55 -0800
+569368352868556800,positive,1.0,,,US Airways,,,0,ok thank you very helpful this is why you're my favorite airline,2015-02-21 21:29:28 -0800
+570275218515726337,negative,1.0,Customer Service Issue,1.0,Southwest,,,0,my first call got dropped waited 15 mins for the second but ran out of time will try again late flightr no way to do this online,2015-02-24 09:33:01 -0800
+570269280748441601,negative,0.6598,Customer Service Issue,0.6598,American,,,0,any idea on what the wait time is for refunds from i was told a few days over the phone but it's well past that,2015-02-24 09:09:26 -0800
+568786394656722944,positive,1.0,,,Delta,,,0,success good work jetblue team,2015-02-20 06:56:58 -0800
+568132204712370178,negative,0.6901,longlines,0.3802,Virgin America,,,0,when will vx use all 6 lga slots instead of 4 today adding aus makes this less likely,2015-02-18 11:37:27 -0800
