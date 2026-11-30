@@ -86,8 +86,44 @@ data/sample/           small sample of the cleaned data
 
 ## Model and evaluation
 
-*TODO*
+### Sentiment classification model
 
+The model uses TF-IDF and Logistic Regression to classify
+customer messages into three sentiment categories:
+positive, neutral, and negative.
+
+- Input feature: `text`
+- Target variable: `airline_sentiment`
+- Total samples: 14,226
+- Training samples (80%): 11,380
+- Testing samples (20%): 2,846
+- Random state: 42
+- Stratified train-test split
+- Balanced class weights to address class imbalance
+
+TF-IDF converts text into numerical features, while Logistic
+Regression performs sentiment classification. This approach
+was selected because it is simple, efficient, interpretable,
+and suitable for text classification tasks.
+
+The trained pipeline is saved as `model.pkl` using joblib,
+allowing predictions without retraining the model.
+
+To train and save the model:
+
+    python src/model.py
+
+Example predictions:
+
+| Input | Predicted sentiment |
+|---|---|
+| I love this airline! | Positive |
+| The service was terrible! | Negative |
+| What time does the flight depart? | Neutral |
+
+### Model evaluation
+
+*TODO*
 ## Streamlit app
 
 *TODO*
