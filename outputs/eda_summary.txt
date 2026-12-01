@@ -1,0 +1,10 @@
+EDA SUMMARY
+===========
+Rows: 14,226   Columns: 11
+Class counts: {'negative': 9077, 'neutral': 2951, 'positive': 2198}
+Class percent: {'negative': 63.8, 'neutral': 20.7, 'positive': 15.5}
+Duplicate texts: 45
+Missing text/target: 0
+Average words per tweet: 16.7
+Longest tweet (words): 34
+Note: classes are imbalanced, so use F1-score, not accuracy alone.
