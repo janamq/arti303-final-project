@@ -82,7 +82,41 @@ data/sample/           small sample of the cleaned data
 
 ## Exploration and visualization
 
-*TODO*
+This part is implemented in `src/eda.py`. Workflow: Explore -> Visualize -> Transform -> Export -> Summary.
+
+To run it (from the project root, with the virtual environment activated):
+
+```bash
+python check_pipeline.py   # creates data/processed/clean.csv
+python -m src.eda          # runs the full EDA workflow
+```
+
+**Explore** (`explore_data`): counts rows and columns, class sizes and percentages, duplicate texts, missing values and tweet length in words.
+
+| Metric | Value |
+|---|---|
+| Rows / columns | 14,226 / 11 |
+| negative / neutral / positive | 63.8% / 20.7% / 15.5% |
+| Duplicate texts | 45 |
+| Missing text or label | 0 |
+| Average / longest tweet | 16.7 / 34 words |
+
+**Visualize** (saved in `outputs/figures/`):
+
+- `class_distribution.png`: tweets per class (shows the imbalance)
+- `text_length_by_sentiment.png`: tweet length (words) by class
+- `sentiment_by_airline.png`: share of each sentiment per airline
+- `negative_reasons.png`: top 8 complaint reasons
+
+**Transform** (`transform_data`): adds `word_count`, `char_count`, `has_question`, `has_exclamation` and `length_group` (short, medium, long).
+
+**Export** (`export_data`): saves the table to `data/processed/eda_features.csv` (not committed to git).
+
+**Summary** (`build_summary`): writes `outputs/eda_summary.txt`.
+
+**Main findings:** negative tweets are about 64% of the data, so a model that always predicts "negative" would look accurate. This is why F1-score is used. Negative tweets are also slightly longer than neutral and positive ones.
+
+**Error handling:** the functions raise `ValueError` for an empty table and `KeyError` for a missing column, and `run_eda` logs an error and re-raises if `clean.csv` is not found.
 
 ## Model and evaluation
 
