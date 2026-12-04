@@ -161,12 +161,49 @@ Example predictions:
 *TODO*
 ## Streamlit app
 
-*TODO*
+
+To run the Streamlit application from the project root, follow these steps in order:
+
+1. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+2. Prepare and clean the dataset:
+
+```bash
+python check_pipeline.py
+```
+
+3. Train the sentiment classification model and generate `model.pkl`:
+
+```bash
+python src/model.py
+```
+
+4. Launch the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+**Application Features:**
+
+- **Single Message Analysis:** Enter a customer message to predict its sentiment (Positive, Neutral, or Negative) and view the confidence score.
+- **CSV File Analysis:** Upload a CSV file to analyze multiple messages, view prediction results and sentiment distribution, and download the results.
+- **Project Visualizations:** Explore the project's visualizations, including sentiment distribution and the confusion matrix.
+
 
 ## Evaluation and tests
 
 ### How to run
-
+```bash
+pip install -r requirements.txt
+python check_pipeline.py
+python src/model.py
+streamlit run app.py
+```
 ```bash
 python -m src.evaluate     # trains on 80%, evaluates on the 20% test set
 pytest tests/              # runs all tests
@@ -274,3 +311,5 @@ only). The model gets 11 of 12 right; it fails on the sarcastic message.
 ## Team contributions
 
 - **Member 1 (Jana):** data loading, validation, cleaning, configuration and logging; dataset selection; repository setup; reviewing and merging pull requests.
+
+- Member 5: Developed the Streamlit application, including single-message analysis, CSV file analysis, confidence scores, visualizations, and downloadable prediction results.
