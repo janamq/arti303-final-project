@@ -78,7 +78,10 @@ src/utils.py           logging and config loading
 src/data_loader.py     load_data, validate_data
 src/cleaning.py        clean_text, clean_data, drop_personal_columns
 config.example.yaml    example settings (copy it to config.yaml and edit)
-data/sample/           small sample of the cleaned data
+src/evaluate.py        metrics, error analysis, sample input check
+tests/                 pytest tests
+pytest.ini             pytest settings
+data/sample/           small sample of the cleaned data and test inputs
 ```
 
 ## Exploration and visualization
@@ -158,7 +161,9 @@ Example predictions:
 
 ### Model evaluation
 
-*TODO*
+See the **Evaluation and tests** section below for the results, error
+analysis and limitations.
+
 ## Streamlit app
 
 
@@ -198,15 +203,11 @@ streamlit run app.py
 ## Evaluation and tests
 
 ### How to run
+
 ```bash
-pip install -r requirements.txt
-python check_pipeline.py
-python src/model.py
-streamlit run app.py
-```
-```bash
+python check_pipeline.py   # creates data/processed/clean.csv (needed for evaluation)
 python -m src.evaluate     # trains on 80%, evaluates on the 20% test set
-pytest tests/              # runs all tests
+pytest tests/              # runs all tests (does not need the full dataset)
 ```
 
 `src/evaluate.py` saves its results in `outputs/`:
