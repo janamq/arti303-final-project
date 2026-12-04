@@ -1,0 +1,11 @@
+# Example configuration. Copy this file to config.yaml and adjust the values.
+data_path: "data/raw/dataset.csv"    # Path to the raw dataset (download it from Kaggle, see README)
+text_column: "text"                  # Column that contains the tweet text
+target_column: "airline_sentiment"   # Column that contains the label (positive, neutral, negative)
+personal_columns:                    # Columns dropped to protect privacy
+  - name
+  - tweet_coord
+  - tweet_location
+  - user_timezone
+test_size: 0.2                       # Share of the data used for testing (20%)
+random_seed: 42                      # Fixed seed so results are reproducible
