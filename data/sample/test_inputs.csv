@@ -1,0 +1,13 @@
+text,expected_sentiment,note
+"Thank you so much, the crew was amazing and the flight was on time!",positive,clear positive
+"Great service today, loved the friendly staff",positive,clear positive
+"My flight was cancelled and nobody answered the phone for 3 hours",negative,clear negative
+"Lost my bag again. Worst airline ever.",negative,clear negative
+"Delayed for 5 hours with no explanation, terrible customer service",negative,clear negative
+"What time does the first flight to Boston leave tomorrow?",neutral,question with no opinion
+"Can I change my seat online?",neutral,question with no opinion
+"Oh great, another delay. Just what I needed.",negative,sarcasm (hard case: may be predicted positive)
+"The flight was fine but the food was bad",negative,mixed opinion (hard case)
+"@united http://t.co/abc123",neutral,only mention and link (empty after cleaning)
+"",neutral,empty input (app should reject it before the model)
+"12345",neutral,numbers only (no meaning)
