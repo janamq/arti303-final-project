@@ -312,7 +312,7 @@ only). The model gets 11 of 12 right; it fails on the sarcastic message.
 ## Team contributions
 
 - **Member 1 (Jana):** data loading, validation, cleaning, configuration and logging; dataset selection; repository setup; reviewing and merging pull requests.
-
-- **Member 4 (Rana Al-asmari):** model evaluation (metrics, confusion matrix, error analysis, limitations), pytest tests, and sample test inputs with expected results.
-
-- Member 5: Developed the Streamlit application, including single-message analysis, CSV file analysis, confidence scores, visualizations, and downloadable prediction results.
+- **Member 2 (Layan):** exploration and visualization (`src/eda.py`: statistics, four figures, feature transformation, CSV export, summary and the `run_eda` entry point), the exploration section of the README, and adding matplotlib and seaborn to `requirements.txt`.
+- **Member 3 (Raneem):** sentiment classification model (`src/model.py`) using TF-IDF and Logistic Regression: training, prediction, and model saving and loading; and the model section of the README.
+- **Member 4 (Rana):** model evaluation (`src/evaluate.py`) with accuracy, F1, confusion matrix and error analysis; pytest tests (`tests/test_pipeline.py`); sample test inputs with expected results (`data/sample/test_inputs.csv`); and the Evaluation and tests section of the README.
+- **Member 5 (Retaj):** Developed the Streamlit application, including single-message analysis, CSV file analysis, confidence scores, visualizations, and downloadable prediction results.
