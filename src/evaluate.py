@@ -46,7 +46,7 @@ def save_confusion_matrix_plot(cm, path):
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
     except ImportError:
-        logger.warning("matplotlib غير موجودة، ما انحفظت صورة مصفوفة الالتباس")
+        logger.warning("matplotlib is not installed, confusion matrix image was not saved")
         return
     fig, ax = plt.subplots(figsize=(5, 4))
     ax.imshow(cm, cmap="Blues")
@@ -89,7 +89,7 @@ def save_results(metrics, errors, output_dir=OUTPUT_DIR):
         f.write("\n")
     errors.to_csv(output_dir / "errors.csv", index=False)
     save_confusion_matrix_plot(metrics["confusion_matrix"], output_dir / "confusion_matrix.png")
-    logger.info("انحفظت نتائج التقييم في %s", output_dir)
+    logger.info("Evaluation results saved to %s", output_dir)
 
 
 if __name__ == "__main__":
@@ -114,10 +114,10 @@ if __name__ == "__main__":
     print(f"F1 (macro): {metrics['f1_macro']:.4f}")
     print(metrics["report"])
     print(confusion_table(metrics["confusion_matrix"]))
-    print("\nأمثلة أخطأ فيها النموذج:")
+    print("\nMisclassified examples:")
     print(errors.to_string())
 
     # 4. نجرب المدخلات التجريبية من data/sample/test_inputs.csv
     samples = check_sample_inputs(model)
-    print("\nالمدخلات التجريبية:")
+    print("\nSample inputs:")
     print(samples[["text", "expected_sentiment", "predicted", "correct"]].to_string())
