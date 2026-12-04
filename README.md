@@ -26,7 +26,7 @@ Download it from the link above and place the CSV file at:
 data/raw/dataset.csv
 ```
 
-A 100-row sample of the cleaned data is provided in `data/sample/sample.csv`.
+A 100-row sample of the cleaned data is provided in `data/sample/sample.csv`. It is an excerpt of the original dataset and uses the same license (CC BY-NC-SA 4.0).
 
 ### Data summary
 
@@ -77,6 +77,7 @@ check_pipeline.py      runs load -> validate -> clean -> export
 src/utils.py           logging and config loading
 src/data_loader.py     load_data, validate_data
 src/cleaning.py        clean_text, clean_data, drop_personal_columns
+config.example.yaml    example settings (copy it to config.yaml and edit)
 data/sample/           small sample of the cleaned data
 ```
 
@@ -272,4 +273,4 @@ only). The model gets 11 of 12 right; it fails on the sarcastic message.
 
 ## Team contributions
 
-*TODO*
+- **Member 1 (Jana):** data loading, validation, cleaning, configuration and logging; dataset selection; repository setup; reviewing and merging pull requests.
