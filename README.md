@@ -6,8 +6,6 @@ spot unhappy customers quickly. The pipeline loads, validates and cleans the
 data, trains a TF-IDF + Logistic Regression model, and exposes the results
 through a Streamlit interface.
 
-> Sections marked *TODO* are completed by the member responsible for that part.
-
 ## Dataset
 
 - **Name:** Twitter US Airline Sentiment
